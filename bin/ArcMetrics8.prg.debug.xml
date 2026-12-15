@@ -1,0 +1,1270 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<debugInfo>
+    <manifest filename="D:\Projects\Garmin - tarcza2\ArcMetrics8\manifest.xml"/>
+    <pcToLineNum>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="1" lineNum="84" parent="globals/ArcMetrics8View" pc="268435460" symbol="&lt;init&gt;"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="1" lineNum="111" parent="globals/ArcMetrics8View" pc="268435471" symbol="&lt;init&gt;"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="1" lineNum="112" parent="globals/ArcMetrics8View" pc="268435480" symbol="&lt;init&gt;"/>
+        <entry filename="d:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\bin\\gen\\006-B4536-00\\source\\Rez.mcgen" id="2" lineNum="7" parent="globals/Rez" pc="268435490" symbol="&lt;init&gt;"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="3" lineNum="877" parent="globals/ArcMetrics8Delegate" pc="268435510" symbol="&lt;init&gt;"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8App.mc" id="4" lineNum="5" parent="globals/ArcMetrics8App" pc="268435522" symbol="&lt;init&gt;"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="5" lineNum="319" parent="globals/ArcMetrics8View" pc="268435534" symbol="complicationAt"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="5" lineNum="320" parent="globals/ArcMetrics8View" pc="268435537" symbol="complicationAt"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="5" lineNum="320" parent="globals/ArcMetrics8View" pc="268435556" symbol="complicationAt"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="5" lineNum="321" parent="globals/ArcMetrics8View" pc="268435561" symbol="complicationAt"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="5" lineNum="322" parent="globals/ArcMetrics8View" pc="268435577" symbol="complicationAt"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="5" lineNum="324" parent="globals/ArcMetrics8View" pc="268435593" symbol="complicationAt"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="5" lineNum="325" parent="globals/ArcMetrics8View" pc="268435617" symbol="complicationAt"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="5" lineNum="327" parent="globals/ArcMetrics8View" pc="268435623" symbol="complicationAt"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="5" lineNum="328" parent="globals/ArcMetrics8View" pc="268435647" symbol="complicationAt"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="5" lineNum="330" parent="globals/ArcMetrics8View" pc="268435653" symbol="complicationAt"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="5" lineNum="331" parent="globals/ArcMetrics8View" pc="268435679" symbol="complicationAt"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="5" lineNum="331" parent="globals/ArcMetrics8View" pc="268435687" symbol="complicationAt"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="5" lineNum="332" parent="globals/ArcMetrics8View" pc="268435693" symbol="complicationAt"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="5" lineNum="334" parent="globals/ArcMetrics8View" pc="268435699" symbol="complicationAt"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="5" lineNum="337" parent="globals/ArcMetrics8View" pc="268435776" symbol="complicationAt"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="5" lineNum="339" parent="globals/ArcMetrics8View" pc="268435782" symbol="complicationAt"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="5" lineNum="340" parent="globals/ArcMetrics8View" pc="268435808" symbol="complicationAt"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="5" lineNum="342" parent="globals/ArcMetrics8View" pc="268435814" symbol="complicationAt"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="5" lineNum="343" parent="globals/ArcMetrics8View" pc="268435841" symbol="complicationAt"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="5" lineNum="345" parent="globals/ArcMetrics8View" pc="268435847" symbol="complicationAt"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="5" lineNum="346" parent="globals/ArcMetrics8View" pc="268435874" symbol="complicationAt"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="5" lineNum="348" parent="globals/ArcMetrics8View" pc="268435880" symbol="complicationAt"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="5" lineNum="349" parent="globals/ArcMetrics8View" pc="268435906" symbol="complicationAt"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="5" lineNum="352" parent="globals/ArcMetrics8View" pc="268435912" symbol="complicationAt"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="6" lineNum="372" parent="globals/ArcMetrics8View" pc="268435914" symbol="warnOnce"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="6" lineNum="373" parent="globals/ArcMetrics8View" pc="268435916" symbol="warnOnce"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="6" lineNum="374" parent="globals/ArcMetrics8View" pc="268435935" symbol="warnOnce"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="6" lineNum="375" parent="globals/ArcMetrics8View" pc="268435944" symbol="warnOnce"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="7" lineNum="732" parent="globals/ArcMetrics8View" pc="268435983" symbol="trackedWidth"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="7" lineNum="733" parent="globals/ArcMetrics8View" pc="268435986" symbol="trackedWidth"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="7" lineNum="734" parent="globals/ArcMetrics8View" pc="268435989" symbol="trackedWidth"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="7" lineNum="735" parent="globals/ArcMetrics8View" pc="268436005" symbol="trackedWidth"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="7" lineNum="737" parent="globals/ArcMetrics8View" pc="268436053" symbol="trackedWidth"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="7" lineNum="737" parent="globals/ArcMetrics8View" pc="268436066" symbol="trackedWidth"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="7" lineNum="738" parent="globals/ArcMetrics8View" pc="268436093" symbol="trackedWidth"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="8" lineNum="790" parent="globals/ArcMetrics8View" pc="268436096" symbol="weekday"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="8" lineNum="792" parent="globals/ArcMetrics8View" pc="268436099" symbol="weekday"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="8" lineNum="793" parent="globals/ArcMetrics8View" pc="268436106" symbol="weekday"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="8" lineNum="793" parent="globals/ArcMetrics8View" pc="268436114" symbol="weekday"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="8" lineNum="794" parent="globals/ArcMetrics8View" pc="268436124" symbol="weekday"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="9" lineNum="819" parent="globals/ArcMetrics8View" pc="268436226" symbol="px"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="9" lineNum="820" parent="globals/ArcMetrics8View" pc="268436229" symbol="px"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="9" lineNum="821" parent="globals/ArcMetrics8View" pc="268436257" symbol="px"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="9" lineNum="821" parent="globals/ArcMetrics8View" pc="268436265" symbol="px"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="9" lineNum="822" parent="globals/ArcMetrics8View" pc="268436271" symbol="px"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="10" lineNum="776" parent="globals/ArcMetrics8View" pc="268436274" symbol="adjacentDate"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="10" lineNum="777" parent="globals/ArcMetrics8View" pc="268436276" symbol="adjacentDate"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="10" lineNum="778" parent="globals/ArcMetrics8View" pc="268436283" symbol="adjacentDate"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="10" lineNum="779" parent="globals/ArcMetrics8View" pc="268436291" symbol="adjacentDate"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="10" lineNum="780" parent="globals/ArcMetrics8View" pc="268436298" symbol="adjacentDate"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="10" lineNum="780" parent="globals/ArcMetrics8View" pc="268436306" symbol="adjacentDate"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="10" lineNum="780" parent="globals/ArcMetrics8View" pc="268436310" symbol="adjacentDate"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="10" lineNum="781" parent="globals/ArcMetrics8View" pc="268436320" symbol="adjacentDate"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="10" lineNum="782" parent="globals/ArcMetrics8View" pc="268436337" symbol="adjacentDate"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="10" lineNum="783" parent="globals/ArcMetrics8View" pc="268436355" symbol="adjacentDate"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="10" lineNum="784" parent="globals/ArcMetrics8View" pc="268436359" symbol="adjacentDate"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="10" lineNum="785" parent="globals/ArcMetrics8View" pc="268436366" symbol="adjacentDate"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="10" lineNum="785" parent="globals/ArcMetrics8View" pc="268436374" symbol="adjacentDate"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="10" lineNum="785" parent="globals/ArcMetrics8View" pc="268436378" symbol="adjacentDate"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="10" lineNum="787" parent="globals/ArcMetrics8View" pc="268436391" symbol="adjacentDate"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="11" lineNum="563" parent="globals/ArcMetrics8View" pc="268436411" symbol="drawClockGlow"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="11" lineNum="567" parent="globals/ArcMetrics8View" pc="268436414" symbol="drawClockGlow"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="11" lineNum="568" parent="globals/ArcMetrics8View" pc="268436432" symbol="drawClockGlow"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="11" lineNum="568" parent="globals/ArcMetrics8View" pc="268436439" symbol="drawClockGlow"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="11" lineNum="570" parent="globals/ArcMetrics8View" pc="268436443" symbol="drawClockGlow"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="11" lineNum="571" parent="globals/ArcMetrics8View" pc="268436458" symbol="drawClockGlow"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="11" lineNum="572" parent="globals/ArcMetrics8View" pc="268436471" symbol="drawClockGlow"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="11" lineNum="573" parent="globals/ArcMetrics8View" pc="268436474" symbol="drawClockGlow"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="11" lineNum="574" parent="globals/ArcMetrics8View" pc="268436486" symbol="drawClockGlow"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="11" lineNum="575" parent="globals/ArcMetrics8View" pc="268436498" symbol="drawClockGlow"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="11" lineNum="576" parent="globals/ArcMetrics8View" pc="268436508" symbol="drawClockGlow"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="11" lineNum="577" parent="globals/ArcMetrics8View" pc="268436521" symbol="drawClockGlow"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="11" lineNum="578" parent="globals/ArcMetrics8View" pc="268436549" symbol="drawClockGlow"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="11" lineNum="579" parent="globals/ArcMetrics8View" pc="268436557" symbol="drawClockGlow"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="11" lineNum="580" parent="globals/ArcMetrics8View" pc="268436566" symbol="drawClockGlow"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="11" lineNum="582" parent="globals/ArcMetrics8View" pc="268436583" symbol="drawClockGlow"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="11" lineNum="584" parent="globals/ArcMetrics8View" pc="268436625" symbol="drawClockGlow"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="11" lineNum="587" parent="globals/ArcMetrics8View" pc="268436642" symbol="drawClockGlow"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="12" lineNum="688" parent="globals/ArcMetrics8View" pc="268436663" symbol="fontFor"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="12" lineNum="689" parent="globals/ArcMetrics8View" pc="268436666" symbol="fontFor"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="12" lineNum="690" parent="globals/ArcMetrics8View" pc="268436694" symbol="fontFor"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="12" lineNum="690" parent="globals/ArcMetrics8View" pc="268436702" symbol="fontFor"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="12" lineNum="691" parent="globals/ArcMetrics8View" pc="268436709" symbol="fontFor"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="12" lineNum="691" parent="globals/ArcMetrics8View" pc="268436727" symbol="fontFor"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="12" lineNum="694" parent="globals/ArcMetrics8View" pc="268436739" symbol="fontFor"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="12" lineNum="695" parent="globals/ArcMetrics8View" pc="268436742" symbol="fontFor"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="12" lineNum="697" parent="globals/ArcMetrics8View" pc="268436757" symbol="fontFor"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="12" lineNum="698" parent="globals/ArcMetrics8View" pc="268436761" symbol="fontFor"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="12" lineNum="699" parent="globals/ArcMetrics8View" pc="268436777" symbol="fontFor"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="12" lineNum="700" parent="globals/ArcMetrics8View" pc="268436784" symbol="fontFor"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="12" lineNum="705" parent="globals/ArcMetrics8View" pc="268436841" symbol="fontFor"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="12" lineNum="706" parent="globals/ArcMetrics8View" pc="268436845" symbol="fontFor"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="12" lineNum="709" parent="globals/ArcMetrics8View" pc="268436876" symbol="fontFor"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="12" lineNum="709" parent="globals/ArcMetrics8View" pc="268436882" symbol="fontFor"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="12" lineNum="710" parent="globals/ArcMetrics8View" pc="268436897" symbol="fontFor"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="12" lineNum="711" parent="globals/ArcMetrics8View" pc="268436907" symbol="fontFor"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="13" lineNum="355" parent="globals/ArcMetrics8View" pc="268436910" symbol="insideField"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="13" lineNum="356" parent="globals/ArcMetrics8View" pc="268436912" symbol="insideField"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="14" lineNum="766" parent="globals/ArcMetrics8View" pc="268436951" symbol="isLeap"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="14" lineNum="767" parent="globals/ArcMetrics8View" pc="268436953" symbol="isLeap"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="15" lineNum="591" parent="globals/ArcMetrics8View" pc="268436988" symbol="drawClock"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="15" lineNum="593" parent="globals/ArcMetrics8View" pc="268436991" symbol="drawClock"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="15" lineNum="594" parent="globals/ArcMetrics8View" pc="268436999" symbol="drawClock"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="15" lineNum="595" parent="globals/ArcMetrics8View" pc="268437027" symbol="drawClock"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="15" lineNum="596" parent="globals/ArcMetrics8View" pc="268437034" symbol="drawClock"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="15" lineNum="597" parent="globals/ArcMetrics8View" pc="268437062" symbol="drawClock"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="15" lineNum="598" parent="globals/ArcMetrics8View" pc="268437069" symbol="drawClock"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="15" lineNum="599" parent="globals/ArcMetrics8View" pc="268437090" symbol="drawClock"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="15" lineNum="600" parent="globals/ArcMetrics8View" pc="268437117" symbol="drawClock"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="15" lineNum="602" parent="globals/ArcMetrics8View" pc="268437164" symbol="drawClock"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="15" lineNum="604" parent="globals/ArcMetrics8View" pc="268437211" symbol="drawClock"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="15" lineNum="605" parent="globals/ArcMetrics8View" pc="268437238" symbol="drawClock"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="15" lineNum="606" parent="globals/ArcMetrics8View" pc="268437266" symbol="drawClock"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="16" lineNum="677" parent="globals/ArcMetrics8View" pc="268437275" symbol="drawAmbient"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="16" lineNum="680" parent="globals/ArcMetrics8View" pc="268437278" symbol="drawAmbient"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="16" lineNum="681" parent="globals/ArcMetrics8View" pc="268437291" symbol="drawAmbient"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="16" lineNum="682" parent="globals/ArcMetrics8View" pc="268437313" symbol="drawAmbient"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="16" lineNum="683" parent="globals/ArcMetrics8View" pc="268437348" symbol="drawAmbient"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="17" lineNum="741" parent="globals/ArcMetrics8View" pc="268437418" symbol="text"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="17" lineNum="742" parent="globals/ArcMetrics8View" pc="268437421" symbol="text"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="17" lineNum="743" parent="globals/ArcMetrics8View" pc="268437433" symbol="text"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="17" lineNum="744" parent="globals/ArcMetrics8View" pc="268437468" symbol="text"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="17" lineNum="745" parent="globals/ArcMetrics8View" pc="268437482" symbol="text"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="17" lineNum="746" parent="globals/ArcMetrics8View" pc="268437498" symbol="text"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="17" lineNum="747" parent="globals/ArcMetrics8View" pc="268437516" symbol="text"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="17" lineNum="749" parent="globals/ArcMetrics8View" pc="268437538" symbol="text"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="17" lineNum="750" parent="globals/ArcMetrics8View" pc="268437552" symbol="text"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="17" lineNum="753" parent="globals/ArcMetrics8View" pc="268437593" symbol="text"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="18" lineNum="824" parent="globals/ArcMetrics8View" pc="268437637" symbol="clamp"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="18" lineNum="825" parent="globals/ArcMetrics8View" pc="268437639" symbol="clamp"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="18" lineNum="825" parent="globals/ArcMetrics8View" pc="268437647" symbol="clamp"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="18" lineNum="826" parent="globals/ArcMetrics8View" pc="268437653" symbol="clamp"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="18" lineNum="826" parent="globals/ArcMetrics8View" pc="268437661" symbol="clamp"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="18" lineNum="827" parent="globals/ArcMetrics8View" pc="268437667" symbol="clamp"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="19" lineNum="248" parent="globals/ArcMetrics8View" pc="268437670" symbol="refreshMetrics"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="19" lineNum="249" parent="globals/ArcMetrics8View" pc="268437673" symbol="refreshMetrics"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="19" lineNum="250" parent="globals/ArcMetrics8View" pc="268437681" symbol="refreshMetrics"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="19" lineNum="250" parent="globals/ArcMetrics8View" pc="268437691" symbol="refreshMetrics"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="19" lineNum="250" parent="globals/ArcMetrics8View" pc="268437701" symbol="refreshMetrics"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="19" lineNum="250" parent="globals/ArcMetrics8View" pc="268437710" symbol="refreshMetrics"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="19" lineNum="251" parent="globals/ArcMetrics8View" pc="268437719" symbol="refreshMetrics"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="19" lineNum="252" parent="globals/ArcMetrics8View" pc="268437727" symbol="refreshMetrics"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="19" lineNum="252" parent="globals/ArcMetrics8View" pc="268437736" symbol="refreshMetrics"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="19" lineNum="252" parent="globals/ArcMetrics8View" pc="268437746" symbol="refreshMetrics"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="19" lineNum="252" parent="globals/ArcMetrics8View" pc="268437755" symbol="refreshMetrics"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="19" lineNum="253" parent="globals/ArcMetrics8View" pc="268437764" symbol="refreshMetrics"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="19" lineNum="256" parent="globals/ArcMetrics8View" pc="268437768" symbol="refreshMetrics"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="19" lineNum="257" parent="globals/ArcMetrics8View" pc="268437802" symbol="refreshMetrics"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="19" lineNum="258" parent="globals/ArcMetrics8View" pc="268437811" symbol="refreshMetrics"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="19" lineNum="258" parent="globals/ArcMetrics8View" pc="268437819" symbol="refreshMetrics"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="19" lineNum="258" parent="globals/ArcMetrics8View" pc="268437827" symbol="refreshMetrics"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="19" lineNum="258" parent="globals/ArcMetrics8View" pc="268437835" symbol="refreshMetrics"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="19" lineNum="259" parent="globals/ArcMetrics8View" pc="268437843" symbol="refreshMetrics"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="19" lineNum="259" parent="globals/ArcMetrics8View" pc="268437851" symbol="refreshMetrics"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="19" lineNum="259" parent="globals/ArcMetrics8View" pc="268437859" symbol="refreshMetrics"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="19" lineNum="260" parent="globals/ArcMetrics8View" pc="268437867" symbol="refreshMetrics"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="19" lineNum="262" parent="globals/ArcMetrics8View" pc="268437875" symbol="refreshMetrics"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="19" lineNum="263" parent="globals/ArcMetrics8View" pc="268437887" symbol="refreshMetrics"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="19" lineNum="264" parent="globals/ArcMetrics8View" pc="268437900" symbol="refreshMetrics"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="19" lineNum="265" parent="globals/ArcMetrics8View" pc="268437913" symbol="refreshMetrics"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="19" lineNum="266" parent="globals/ArcMetrics8View" pc="268437926" symbol="refreshMetrics"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="19" lineNum="266" parent="globals/ArcMetrics8View" pc="268437937" symbol="refreshMetrics"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="19" lineNum="267" parent="globals/ArcMetrics8View" pc="268437960" symbol="refreshMetrics"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="19" lineNum="267" parent="globals/ArcMetrics8View" pc="268437964" symbol="refreshMetrics"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="19" lineNum="270" parent="globals/ArcMetrics8View" pc="268437992" symbol="refreshMetrics"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="19" lineNum="271" parent="globals/ArcMetrics8View" pc="268438020" symbol="refreshMetrics"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="19" lineNum="271" parent="globals/ArcMetrics8View" pc="268438024" symbol="refreshMetrics"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="19" lineNum="274" parent="globals/ArcMetrics8View" pc="268438052" symbol="refreshMetrics"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="19" lineNum="275" parent="globals/ArcMetrics8View" pc="268438067" symbol="refreshMetrics"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="19" lineNum="279" parent="globals/ArcMetrics8View" pc="268438124" symbol="refreshMetrics"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="19" lineNum="281" parent="globals/ArcMetrics8View" pc="268438153" symbol="refreshMetrics"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="19" lineNum="281" parent="globals/ArcMetrics8View" pc="268438157" symbol="refreshMetrics"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="19" lineNum="284" parent="globals/ArcMetrics8View" pc="268438185" symbol="refreshMetrics"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="19" lineNum="285" parent="globals/ArcMetrics8View" pc="268438197" symbol="refreshMetrics"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="19" lineNum="286" parent="globals/ArcMetrics8View" pc="268438203" symbol="refreshMetrics"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="19" lineNum="286" parent="globals/ArcMetrics8View" pc="268438214" symbol="refreshMetrics"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="19" lineNum="287" parent="globals/ArcMetrics8View" pc="268438231" symbol="refreshMetrics"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="19" lineNum="288" parent="globals/ArcMetrics8View" pc="268438261" symbol="refreshMetrics"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="19" lineNum="289" parent="globals/ArcMetrics8View" pc="268438275" symbol="refreshMetrics"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="19" lineNum="291" parent="globals/ArcMetrics8View" pc="268438304" symbol="refreshMetrics"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="19" lineNum="291" parent="globals/ArcMetrics8View" pc="268438323" symbol="refreshMetrics"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="19" lineNum="293" parent="globals/ArcMetrics8View" pc="268438343" symbol="refreshMetrics"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="19" lineNum="293" parent="globals/ArcMetrics8View" pc="268438347" symbol="refreshMetrics"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="19" lineNum="296" parent="globals/ArcMetrics8View" pc="268438378" symbol="refreshMetrics"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="19" lineNum="297" parent="globals/ArcMetrics8View" pc="268438412" symbol="refreshMetrics"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="19" lineNum="298" parent="globals/ArcMetrics8View" pc="268438421" symbol="refreshMetrics"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="19" lineNum="300" parent="globals/ArcMetrics8View" pc="268438429" symbol="refreshMetrics"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="19" lineNum="301" parent="globals/ArcMetrics8View" pc="268438441" symbol="refreshMetrics"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="19" lineNum="302" parent="globals/ArcMetrics8View" pc="268438470" symbol="refreshMetrics"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="19" lineNum="304" parent="globals/ArcMetrics8View" pc="268438493" symbol="refreshMetrics"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="19" lineNum="304" parent="globals/ArcMetrics8View" pc="268438497" symbol="refreshMetrics"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="19" lineNum="305" parent="globals/ArcMetrics8View" pc="268438525" symbol="refreshMetrics"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="19" lineNum="307" parent="globals/ArcMetrics8View" pc="268438534" symbol="refreshMetrics"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="19" lineNum="311" parent="globals/ArcMetrics8View" pc="268438591" symbol="refreshMetrics"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="19" lineNum="312" parent="globals/ArcMetrics8View" pc="268438619" symbol="refreshMetrics"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="19" lineNum="312" parent="globals/ArcMetrics8View" pc="268438623" symbol="refreshMetrics"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="20" lineNum="400" parent="globals/ArcMetrics8View" pc="268438658" symbol="drawProgress"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="20" lineNum="401" parent="globals/ArcMetrics8View" pc="268438661" symbol="drawProgress"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="20" lineNum="402" parent="globals/ArcMetrics8View" pc="268438668" symbol="drawProgress"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="20" lineNum="403" parent="globals/ArcMetrics8View" pc="268438671" symbol="drawProgress"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="20" lineNum="404" parent="globals/ArcMetrics8View" pc="268438675" symbol="drawProgress"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="20" lineNum="405" parent="globals/ArcMetrics8View" pc="268438679" symbol="drawProgress"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="20" lineNum="406" parent="globals/ArcMetrics8View" pc="268438686" symbol="drawProgress"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="20" lineNum="407" parent="globals/ArcMetrics8View" pc="268438690" symbol="drawProgress"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="20" lineNum="408" parent="globals/ArcMetrics8View" pc="268438694" symbol="drawProgress"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="20" lineNum="411" parent="globals/ArcMetrics8View" pc="268438703" symbol="drawProgress"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="20" lineNum="412" parent="globals/ArcMetrics8View" pc="268438725" symbol="drawProgress"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="20" lineNum="413" parent="globals/ArcMetrics8View" pc="268438747" symbol="drawProgress"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="20" lineNum="413" parent="globals/ArcMetrics8View" pc="268438755" symbol="drawProgress"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="20" lineNum="414" parent="globals/ArcMetrics8View" pc="268438759" symbol="drawProgress"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="20" lineNum="419" parent="globals/ArcMetrics8View" pc="268438777" symbol="drawProgress"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="20" lineNum="420" parent="globals/ArcMetrics8View" pc="268438790" symbol="drawProgress"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="20" lineNum="421" parent="globals/ArcMetrics8View" pc="268438803" symbol="drawProgress"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="20" lineNum="422" parent="globals/ArcMetrics8View" pc="268438831" symbol="drawProgress"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="20" lineNum="425" parent="globals/ArcMetrics8View" pc="268438857" symbol="drawProgress"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="20" lineNum="426" parent="globals/ArcMetrics8View" pc="268438864" symbol="drawProgress"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="20" lineNum="427" parent="globals/ArcMetrics8View" pc="268438889" symbol="drawProgress"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="20" lineNum="428" parent="globals/ArcMetrics8View" pc="268438899" symbol="drawProgress"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="20" lineNum="430" parent="globals/ArcMetrics8View" pc="268438906" symbol="drawProgress"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="20" lineNum="431" parent="globals/ArcMetrics8View" pc="268438925" symbol="drawProgress"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="20" lineNum="432" parent="globals/ArcMetrics8View" pc="268438948" symbol="drawProgress"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="20" lineNum="433" parent="globals/ArcMetrics8View" pc="268438970" symbol="drawProgress"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="20" lineNum="434" parent="globals/ArcMetrics8View" pc="268438993" symbol="drawProgress"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="20" lineNum="435" parent="globals/ArcMetrics8View" pc="268439004" symbol="drawProgress"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="20" lineNum="436" parent="globals/ArcMetrics8View" pc="268439011" symbol="drawProgress"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="20" lineNum="437" parent="globals/ArcMetrics8View" pc="268439019" symbol="drawProgress"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="20" lineNum="440" parent="globals/ArcMetrics8View" pc="268439043" symbol="drawProgress"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="20" lineNum="441" parent="globals/ArcMetrics8View" pc="268439071" symbol="drawProgress"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="20" lineNum="442" parent="globals/ArcMetrics8View" pc="268439100" symbol="drawProgress"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="20" lineNum="443" parent="globals/ArcMetrics8View" pc="268439128" symbol="drawProgress"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="20" lineNum="444" parent="globals/ArcMetrics8View" pc="268439147" symbol="drawProgress"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="20" lineNum="445" parent="globals/ArcMetrics8View" pc="268439157" symbol="drawProgress"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="20" lineNum="446" parent="globals/ArcMetrics8View" pc="268439164" symbol="drawProgress"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="20" lineNum="447" parent="globals/ArcMetrics8View" pc="268439181" symbol="drawProgress"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="20" lineNum="451" parent="globals/ArcMetrics8View" pc="268439216" symbol="drawProgress"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="20" lineNum="452" parent="globals/ArcMetrics8View" pc="268439241" symbol="drawProgress"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="20" lineNum="453" parent="globals/ArcMetrics8View" pc="268439261" symbol="drawProgress"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="20" lineNum="456" parent="globals/ArcMetrics8View" pc="268439327" symbol="drawProgress"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="21" lineNum="609" parent="globals/ArcMetrics8View" pc="268439340" symbol="digit"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="21" lineNum="611" parent="globals/ArcMetrics8View" pc="268439342" symbol="digit"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="21" lineNum="612" parent="globals/ArcMetrics8View" pc="268439349" symbol="digit"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="21" lineNum="613" parent="globals/ArcMetrics8View" pc="268439381" symbol="digit"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="21" lineNum="614" parent="globals/ArcMetrics8View" pc="268439431" symbol="digit"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="21" lineNum="615" parent="globals/ArcMetrics8View" pc="268439439" symbol="digit"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="21" lineNum="619" parent="globals/ArcMetrics8View" pc="268439553" symbol="digit"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="21" lineNum="620" parent="globals/ArcMetrics8View" pc="268439561" symbol="digit"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="21" lineNum="626" parent="globals/ArcMetrics8View" pc="268439771" symbol="digit"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="21" lineNum="627" parent="globals/ArcMetrics8View" pc="268439779" symbol="digit"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="21" lineNum="635" parent="globals/ArcMetrics8View" pc="268440069" symbol="digit"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="21" lineNum="636" parent="globals/ArcMetrics8View" pc="268440077" symbol="digit"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="21" lineNum="641" parent="globals/ArcMetrics8View" pc="268440223" symbol="digit"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="21" lineNum="642" parent="globals/ArcMetrics8View" pc="268440231" symbol="digit"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="21" lineNum="648" parent="globals/ArcMetrics8View" pc="268440441" symbol="digit"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="21" lineNum="649" parent="globals/ArcMetrics8View" pc="268440449" symbol="digit"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="21" lineNum="655" parent="globals/ArcMetrics8View" pc="268440656" symbol="digit"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="21" lineNum="656" parent="globals/ArcMetrics8View" pc="268440706" symbol="digit"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="21" lineNum="657" parent="globals/ArcMetrics8View" pc="268440714" symbol="digit"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="21" lineNum="660" parent="globals/ArcMetrics8View" pc="268440796" symbol="digit"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="21" lineNum="661" parent="globals/ArcMetrics8View" pc="268440804" symbol="digit"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="21" lineNum="662" parent="globals/ArcMetrics8View" pc="268440842" symbol="digit"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="21" lineNum="663" parent="globals/ArcMetrics8View" pc="268440880" symbol="digit"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="21" lineNum="664" parent="globals/ArcMetrics8View" pc="268440927" symbol="digit"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="21" lineNum="665" parent="globals/ArcMetrics8View" pc="268440977" symbol="digit"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="21" lineNum="666" parent="globals/ArcMetrics8View" pc="268440985" symbol="digit"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="21" lineNum="673" parent="globals/ArcMetrics8View" pc="268441224" symbol="digit"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="22" lineNum="136" parent="globals/ArcMetrics8View" pc="268441275" symbol="onLayout"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="22" lineNum="137" parent="globals/ArcMetrics8View" pc="268441278" symbol="onLayout"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="22" lineNum="138" parent="globals/ArcMetrics8View" pc="268441287" symbol="onLayout"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="22" lineNum="138" parent="globals/ArcMetrics8View" pc="268441300" symbol="onLayout"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="22" lineNum="139" parent="globals/ArcMetrics8View" pc="268441312" symbol="onLayout"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="22" lineNum="140" parent="globals/ArcMetrics8View" pc="268441327" symbol="onLayout"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="22" lineNum="141" parent="globals/ArcMetrics8View" pc="268441350" symbol="onLayout"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="22" lineNum="142" parent="globals/ArcMetrics8View" pc="268441373" symbol="onLayout"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="22" lineNum="143" parent="globals/ArcMetrics8View" pc="268441382" symbol="onLayout"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="22" lineNum="144" parent="globals/ArcMetrics8View" pc="268441390" symbol="onLayout"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="22" lineNum="145" parent="globals/ArcMetrics8View" pc="268441398" symbol="onLayout"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="23" lineNum="157" parent="globals/ArcMetrics8View" pc="268441407" symbol="onEnterSleep"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="23" lineNum="158" parent="globals/ArcMetrics8View" pc="268441409" symbol="onEnterSleep"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="23" lineNum="159" parent="globals/ArcMetrics8View" pc="268441417" symbol="onEnterSleep"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="24" lineNum="535" parent="globals/ArcMetrics8View" pc="268441429" symbol="drawBattery"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="24" lineNum="538" parent="globals/ArcMetrics8View" pc="268441432" symbol="drawBattery"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="24" lineNum="539" parent="globals/ArcMetrics8View" pc="268441453" symbol="drawBattery"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="24" lineNum="540" parent="globals/ArcMetrics8View" pc="268441468" symbol="drawBattery"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="24" lineNum="541" parent="globals/ArcMetrics8View" pc="268441495" symbol="drawBattery"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="24" lineNum="542" parent="globals/ArcMetrics8View" pc="268441502" symbol="drawBattery"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="24" lineNum="543" parent="globals/ArcMetrics8View" pc="268441509" symbol="drawBattery"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="24" lineNum="545" parent="globals/ArcMetrics8View" pc="268441529" symbol="drawBattery"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="24" lineNum="546" parent="globals/ArcMetrics8View" pc="268441541" symbol="drawBattery"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="24" lineNum="547" parent="globals/ArcMetrics8View" pc="268441561" symbol="drawBattery"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="24" lineNum="548" parent="globals/ArcMetrics8View" pc="268441615" symbol="drawBattery"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="24" lineNum="549" parent="globals/ArcMetrics8View" pc="268441645" symbol="drawBattery"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="24" lineNum="552" parent="globals/ArcMetrics8View" pc="268441683" symbol="drawBattery"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="24" lineNum="553" parent="globals/ArcMetrics8View" pc="268441697" symbol="drawBattery"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="24" lineNum="554" parent="globals/ArcMetrics8View" pc="268441704" symbol="drawBattery"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="24" lineNum="555" parent="globals/ArcMetrics8View" pc="268441724" symbol="drawBattery"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="24" lineNum="557" parent="globals/ArcMetrics8View" pc="268441781" symbol="drawBattery"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="24" lineNum="559" parent="globals/ArcMetrics8View" pc="268441829" symbol="drawBattery"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="25" lineNum="834" parent="globals/ArcMetrics8View" pc="268441842" symbol="rounded"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="25" lineNum="835" parent="globals/ArcMetrics8View" pc="268441845" symbol="rounded"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="25" lineNum="836" parent="globals/ArcMetrics8View" pc="268441857" symbol="rounded"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="25" lineNum="837" parent="globals/ArcMetrics8View" pc="268441869" symbol="rounded"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="25" lineNum="838" parent="globals/ArcMetrics8View" pc="268441881" symbol="rounded"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="25" lineNum="839" parent="globals/ArcMetrics8View" pc="268441893" symbol="rounded"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="25" lineNum="840" parent="globals/ArcMetrics8View" pc="268441911" symbol="rounded"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="25" lineNum="842" parent="globals/ArcMetrics8View" pc="268441922" symbol="rounded"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="25" lineNum="843" parent="globals/ArcMetrics8View" pc="268441932" symbol="rounded"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="25" lineNum="844" parent="globals/ArcMetrics8View" pc="268441942" symbol="rounded"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="25" lineNum="845" parent="globals/ArcMetrics8View" pc="268441952" symbol="rounded"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="25" lineNum="847" parent="globals/ArcMetrics8View" pc="268441965" symbol="rounded"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="25" lineNum="848" parent="globals/ArcMetrics8View" pc="268441975" symbol="rounded"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="25" lineNum="851" parent="globals/ArcMetrics8View" pc="268441988" symbol="rounded"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="25" lineNum="852" parent="globals/ArcMetrics8View" pc="268442005" symbol="rounded"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="25" lineNum="853" parent="globals/ArcMetrics8View" pc="268442019" symbol="rounded"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="26" lineNum="504" parent="globals/ArcMetrics8View" pc="268442051" symbol="drawCalendarAndVitals"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="26" lineNum="505" parent="globals/ArcMetrics8View" pc="268442054" symbol="drawCalendarAndVitals"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="26" lineNum="506" parent="globals/ArcMetrics8View" pc="268442089" symbol="drawCalendarAndVitals"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="26" lineNum="507" parent="globals/ArcMetrics8View" pc="268442116" symbol="drawCalendarAndVitals"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="26" lineNum="508" parent="globals/ArcMetrics8View" pc="268442152" symbol="drawCalendarAndVitals"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="26" lineNum="511" parent="globals/ArcMetrics8View" pc="268442180" symbol="drawCalendarAndVitals"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="26" lineNum="512" parent="globals/ArcMetrics8View" pc="268442191" symbol="drawCalendarAndVitals"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="26" lineNum="513" parent="globals/ArcMetrics8View" pc="268442195" symbol="drawCalendarAndVitals"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="26" lineNum="513" parent="globals/ArcMetrics8View" pc="268442203" symbol="drawCalendarAndVitals"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="26" lineNum="514" parent="globals/ArcMetrics8View" pc="268442211" symbol="drawCalendarAndVitals"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="26" lineNum="515" parent="globals/ArcMetrics8View" pc="268442239" symbol="drawCalendarAndVitals"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="26" lineNum="516" parent="globals/ArcMetrics8View" pc="268442268" symbol="drawCalendarAndVitals"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="26" lineNum="517" parent="globals/ArcMetrics8View" pc="268442287" symbol="drawCalendarAndVitals"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="26" lineNum="520" parent="globals/ArcMetrics8View" pc="268442340" symbol="drawCalendarAndVitals"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="26" lineNum="521" parent="globals/ArcMetrics8View" pc="268442358" symbol="drawCalendarAndVitals"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="26" lineNum="522" parent="globals/ArcMetrics8View" pc="268442376" symbol="drawCalendarAndVitals"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="26" lineNum="523" parent="globals/ArcMetrics8View" pc="268442424" symbol="drawCalendarAndVitals"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="26" lineNum="524" parent="globals/ArcMetrics8View" pc="268442468" symbol="drawCalendarAndVitals"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="26" lineNum="525" parent="globals/ArcMetrics8View" pc="268442516" symbol="drawCalendarAndVitals"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="26" lineNum="527" parent="globals/ArcMetrics8View" pc="268442557" symbol="drawCalendarAndVitals"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="26" lineNum="528" parent="globals/ArcMetrics8View" pc="268442577" symbol="drawCalendarAndVitals"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="26" lineNum="529" parent="globals/ArcMetrics8View" pc="268442600" symbol="drawCalendarAndVitals"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="26" lineNum="530" parent="globals/ArcMetrics8View" pc="268442664" symbol="drawCalendarAndVitals"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="26" lineNum="531" parent="globals/ArcMetrics8View" pc="268442709" symbol="drawCalendarAndVitals"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="26" lineNum="532" parent="globals/ArcMetrics8View" pc="268442751" symbol="drawCalendarAndVitals"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="27" lineNum="829" parent="globals/ArcMetrics8View" pc="268442764" symbol="line"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="27" lineNum="830" parent="globals/ArcMetrics8View" pc="268442766" symbol="line"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="27" lineNum="831" parent="globals/ArcMetrics8View" pc="268442783" symbol="line"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="27" lineNum="832" parent="globals/ArcMetrics8View" pc="268442803" symbol="line"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="28" lineNum="359" parent="globals/ArcMetrics8View" pc="268442854" symbol="firstValid"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="28" lineNum="360" parent="globals/ArcMetrics8View" pc="268442857" symbol="firstValid"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="28" lineNum="360" parent="globals/ArcMetrics8View" pc="268442863" symbol="firstValid"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="28" lineNum="362" parent="globals/ArcMetrics8View" pc="268442868" symbol="firstValid"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="28" lineNum="363" parent="globals/ArcMetrics8View" pc="268442879" symbol="firstValid"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="28" lineNum="364" parent="globals/ArcMetrics8View" pc="268442888" symbol="firstValid"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="28" lineNum="364" parent="globals/ArcMetrics8View" pc="268442894" symbol="firstValid"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="28" lineNum="365" parent="globals/ArcMetrics8View" pc="268442900" symbol="firstValid"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="28" lineNum="366" parent="globals/ArcMetrics8View" pc="268442934" symbol="firstValid"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="28" lineNum="369" parent="globals/ArcMetrics8View" pc="268442972" symbol="firstValid"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="29" lineNum="379" parent="globals/ArcMetrics8View" pc="268442974" symbol="stepFraction"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="29" lineNum="380" parent="globals/ArcMetrics8View" pc="268442976" symbol="stepFraction"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="29" lineNum="380" parent="globals/ArcMetrics8View" pc="268443004" symbol="stepFraction"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="29" lineNum="381" parent="globals/ArcMetrics8View" pc="268443009" symbol="stepFraction"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="30" lineNum="493" parent="globals/ArcMetrics8View" pc="268443047" symbol="drawSteps"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="30" lineNum="494" parent="globals/ArcMetrics8View" pc="268443050" symbol="drawSteps"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="30" lineNum="495" parent="globals/ArcMetrics8View" pc="268443086" symbol="drawSteps"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="30" lineNum="496" parent="globals/ArcMetrics8View" pc="268443115" symbol="drawSteps"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="30" lineNum="497" parent="globals/ArcMetrics8View" pc="268443122" symbol="drawSteps"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="30" lineNum="498" parent="globals/ArcMetrics8View" pc="268443150" symbol="drawSteps"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="30" lineNum="500" parent="globals/ArcMetrics8View" pc="268443209" symbol="drawSteps"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="30" lineNum="501" parent="globals/ArcMetrics8View" pc="268443240" symbol="drawSteps"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="31" lineNum="395" parent="globals/ArcMetrics8View" pc="268443276" symbol="drawFrame"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="31" lineNum="397" parent="globals/ArcMetrics8View" pc="268443278" symbol="drawFrame"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="32" lineNum="384" parent="globals/ArcMetrics8View" pc="268443308" symbol="batteryFraction"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="32" lineNum="385" parent="globals/ArcMetrics8View" pc="268443310" symbol="batteryFraction"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="32" lineNum="385" parent="globals/ArcMetrics8View" pc="268443319" symbol="batteryFraction"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="32" lineNum="386" parent="globals/ArcMetrics8View" pc="268443324" symbol="batteryFraction"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="34" lineNum="162" parent="globals/ArcMetrics8View" pc="268443350" symbol="onExitSleep"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="34" lineNum="163" parent="globals/ArcMetrics8View" pc="268443352" symbol="onExitSleep"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="34" lineNum="164" parent="globals/ArcMetrics8View" pc="268443360" symbol="onExitSleep"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="34" lineNum="165" parent="globals/ArcMetrics8View" pc="268443368" symbol="onExitSleep"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="34" lineNum="166" parent="globals/ArcMetrics8View" pc="268443376" symbol="onExitSleep"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="35" lineNum="148" parent="globals/ArcMetrics8View" pc="268443388" symbol="onShow"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="35" lineNum="149" parent="globals/ArcMetrics8View" pc="268443390" symbol="onShow"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="35" lineNum="150" parent="globals/ArcMetrics8View" pc="268443398" symbol="onShow"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="36" lineNum="169" parent="globals/ArcMetrics8View" pc="268443407" symbol="traceStartup"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="36" lineNum="170" parent="globals/ArcMetrics8View" pc="268443409" symbol="traceStartup"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="36" lineNum="171" parent="globals/ArcMetrics8View" pc="268443417" symbol="traceStartup"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="37" lineNum="806" parent="globals/ArcMetrics8View" pc="268443442" symbol="isoWeek"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="37" lineNum="807" parent="globals/ArcMetrics8View" pc="268443445" symbol="isoWeek"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="37" lineNum="808" parent="globals/ArcMetrics8View" pc="268443449" symbol="isoWeek"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="37" lineNum="808" parent="globals/ArcMetrics8View" pc="268443461" symbol="isoWeek"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="37" lineNum="809" parent="globals/ArcMetrics8View" pc="268443488" symbol="isoWeek"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="37" lineNum="810" parent="globals/ArcMetrics8View" pc="268443501" symbol="isoWeek"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="37" lineNum="811" parent="globals/ArcMetrics8View" pc="268443535" symbol="isoWeek"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="37" lineNum="811" parent="globals/ArcMetrics8View" pc="268443543" symbol="isoWeek"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="37" lineNum="812" parent="globals/ArcMetrics8View" pc="268443560" symbol="isoWeek"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="37" lineNum="812" parent="globals/ArcMetrics8View" pc="268443576" symbol="isoWeek"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="37" lineNum="813" parent="globals/ArcMetrics8View" pc="268443582" symbol="isoWeek"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="38" lineNum="770" parent="globals/ArcMetrics8View" pc="268443585" symbol="daysInMonth"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="38" lineNum="771" parent="globals/ArcMetrics8View" pc="268443588" symbol="daysInMonth"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="38" lineNum="772" parent="globals/ArcMetrics8View" pc="268443595" symbol="daysInMonth"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="38" lineNum="772" parent="globals/ArcMetrics8View" pc="268443616" symbol="daysInMonth"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="38" lineNum="773" parent="globals/ArcMetrics8View" pc="268443622" symbol="daysInMonth"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="39" lineNum="389" parent="globals/ArcMetrics8View" pc="268443631" symbol="valueString"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="39" lineNum="390" parent="globals/ArcMetrics8View" pc="268443633" symbol="valueString"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="39" lineNum="390" parent="globals/ArcMetrics8View" pc="268443646" symbol="valueString"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="39" lineNum="391" parent="globals/ArcMetrics8View" pc="268443655" symbol="valueString"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="40" lineNum="856" parent="globals/ArcMetrics8View" pc="268443689" symbol="polygon"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="40" lineNum="857" parent="globals/ArcMetrics8View" pc="268443692" symbol="polygon"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="40" lineNum="858" parent="globals/ArcMetrics8View" pc="268443695" symbol="polygon"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="40" lineNum="858" parent="globals/ArcMetrics8View" pc="268443714" symbol="polygon"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="40" lineNum="859" parent="globals/ArcMetrics8View" pc="268443724" symbol="polygon"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="40" lineNum="861" parent="globals/ArcMetrics8View" pc="268443741" symbol="polygon"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="40" lineNum="862" parent="globals/ArcMetrics8View" pc="268443752" symbol="polygon"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="40" lineNum="863" parent="globals/ArcMetrics8View" pc="268443763" symbol="polygon"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="40" lineNum="864" parent="globals/ArcMetrics8View" pc="268443767" symbol="polygon"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="40" lineNum="865" parent="globals/ArcMetrics8View" pc="268443783" symbol="polygon"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="40" lineNum="868" parent="globals/ArcMetrics8View" pc="268443862" symbol="polygon"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="41" lineNum="757" parent="globals/ArcMetrics8View" pc="268443895" symbol="metric"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="41" lineNum="758" parent="globals/ArcMetrics8View" pc="268443898" symbol="metric"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="41" lineNum="759" parent="globals/ArcMetrics8View" pc="268443910" symbol="metric"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="41" lineNum="760" parent="globals/ArcMetrics8View" pc="268443922" symbol="metric"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="41" lineNum="761" parent="globals/ArcMetrics8View" pc="268443949" symbol="metric"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="41" lineNum="761" parent="globals/ArcMetrics8View" pc="268443957" symbol="metric"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="41" lineNum="762" parent="globals/ArcMetrics8View" pc="268443970" symbol="metric"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="42" lineNum="817" parent="globals/ArcMetrics8View" pc="268444000" symbol="x"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="42" lineNum="817" parent="globals/ArcMetrics8View" pc="268444002" symbol="x"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="43" lineNum="818" parent="globals/ArcMetrics8View" pc="268444035" symbol="y"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="43" lineNum="818" parent="globals/ArcMetrics8View" pc="268444037" symbol="y"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="44" lineNum="132" parent="globals/ArcMetrics8View" pc="268444070" symbol="initialize"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="44" lineNum="133" parent="globals/ArcMetrics8View" pc="268444072" symbol="initialize"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="45" lineNum="175" parent="globals/ArcMetrics8View" pc="268444085" symbol="onUpdate"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="45" lineNum="176" parent="globals/ArcMetrics8View" pc="268444088" symbol="onUpdate"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="45" lineNum="176" parent="globals/ArcMetrics8View" pc="268444097" symbol="onUpdate"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="45" lineNum="177" parent="globals/ArcMetrics8View" pc="268444111" symbol="onUpdate"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="45" lineNum="178" parent="globals/ArcMetrics8View" pc="268444125" symbol="onUpdate"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="45" lineNum="179" parent="globals/ArcMetrics8View" pc="268444145" symbol="onUpdate"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="45" lineNum="180" parent="globals/ArcMetrics8View" pc="268444153" symbol="onUpdate"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="45" lineNum="180" parent="globals/ArcMetrics8View" pc="268444164" symbol="onUpdate"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="45" lineNum="181" parent="globals/ArcMetrics8View" pc="268444179" symbol="onUpdate"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="45" lineNum="183" parent="globals/ArcMetrics8View" pc="268444191" symbol="onUpdate"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="45" lineNum="184" parent="globals/ArcMetrics8View" pc="268444203" symbol="onUpdate"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="45" lineNum="185" parent="globals/ArcMetrics8View" pc="268444220" symbol="onUpdate"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="45" lineNum="186" parent="globals/ArcMetrics8View" pc="268444228" symbol="onUpdate"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="45" lineNum="187" parent="globals/ArcMetrics8View" pc="268444236" symbol="onUpdate"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="45" lineNum="188" parent="globals/ArcMetrics8View" pc="268444244" symbol="onUpdate"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="45" lineNum="189" parent="globals/ArcMetrics8View" pc="268444252" symbol="onUpdate"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="45" lineNum="190" parent="globals/ArcMetrics8View" pc="268444260" symbol="onUpdate"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="45" lineNum="191" parent="globals/ArcMetrics8View" pc="268444268" symbol="onUpdate"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="45" lineNum="193" parent="globals/ArcMetrics8View" pc="268444276" symbol="onUpdate"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="45" lineNum="194" parent="globals/ArcMetrics8View" pc="268444284" symbol="onUpdate"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="45" lineNum="194" parent="globals/ArcMetrics8View" pc="268444289" symbol="onUpdate"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="45" lineNum="194" parent="globals/ArcMetrics8View" pc="268444293" symbol="onUpdate"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="45" lineNum="194" parent="globals/ArcMetrics8View" pc="268444297" symbol="onUpdate"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="45" lineNum="195" parent="globals/ArcMetrics8View" pc="268444301" symbol="onUpdate"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="45" lineNum="195" parent="globals/ArcMetrics8View" pc="268444305" symbol="onUpdate"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="45" lineNum="195" parent="globals/ArcMetrics8View" pc="268444309" symbol="onUpdate"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="45" lineNum="196" parent="globals/ArcMetrics8View" pc="268444316" symbol="onUpdate"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="45" lineNum="197" parent="globals/ArcMetrics8View" pc="268444344" symbol="onUpdate"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="45" lineNum="198" parent="globals/ArcMetrics8View" pc="268444351" symbol="onUpdate"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="45" lineNum="198" parent="globals/ArcMetrics8View" pc="268444358" symbol="onUpdate"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="45" lineNum="201" parent="globals/ArcMetrics8View" pc="268444368" symbol="onUpdate"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="45" lineNum="202" parent="globals/ArcMetrics8View" pc="268444376" symbol="onUpdate"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="45" lineNum="202" parent="globals/ArcMetrics8View" pc="268444384" symbol="onUpdate"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="45" lineNum="203" parent="globals/ArcMetrics8View" pc="268444406" symbol="onUpdate"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="45" lineNum="206" parent="globals/ArcMetrics8View" pc="268444410" symbol="onUpdate"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="45" lineNum="207" parent="globals/ArcMetrics8View" pc="268444424" symbol="onUpdate"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="45" lineNum="208" parent="globals/ArcMetrics8View" pc="268444440" symbol="onUpdate"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="45" lineNum="209" parent="globals/ArcMetrics8View" pc="268444454" symbol="onUpdate"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="45" lineNum="209" parent="globals/ArcMetrics8View" pc="268444462" symbol="onUpdate"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="45" lineNum="210" parent="globals/ArcMetrics8View" pc="268444476" symbol="onUpdate"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="45" lineNum="211" parent="globals/ArcMetrics8View" pc="268444487" symbol="onUpdate"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="45" lineNum="212" parent="globals/ArcMetrics8View" pc="268444501" symbol="onUpdate"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="45" lineNum="213" parent="globals/ArcMetrics8View" pc="268444523" symbol="onUpdate"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="45" lineNum="214" parent="globals/ArcMetrics8View" pc="268444537" symbol="onUpdate"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="45" lineNum="215" parent="globals/ArcMetrics8View" pc="268444559" symbol="onUpdate"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="45" lineNum="216" parent="globals/ArcMetrics8View" pc="268444573" symbol="onUpdate"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="45" lineNum="217" parent="globals/ArcMetrics8View" pc="268444584" symbol="onUpdate"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="45" lineNum="218" parent="globals/ArcMetrics8View" pc="268444603" symbol="onUpdate"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="45" lineNum="219" parent="globals/ArcMetrics8View" pc="268444617" symbol="onUpdate"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="45" lineNum="220" parent="globals/ArcMetrics8View" pc="268444647" symbol="onUpdate"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="45" lineNum="222" parent="globals/ArcMetrics8View" pc="268444661" symbol="onUpdate"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="45" lineNum="223" parent="globals/ArcMetrics8View" pc="268444679" symbol="onUpdate"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="45" lineNum="224" parent="globals/ArcMetrics8View" pc="268444721" symbol="onUpdate"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="45" lineNum="225" parent="globals/ArcMetrics8View" pc="268444757" symbol="onUpdate"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="45" lineNum="226" parent="globals/ArcMetrics8View" pc="268444800" symbol="onUpdate"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="45" lineNum="228" parent="globals/ArcMetrics8View" pc="268444837" symbol="onUpdate"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="45" lineNum="229" parent="globals/ArcMetrics8View" pc="268444868" symbol="onUpdate"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="45" lineNum="230" parent="globals/ArcMetrics8View" pc="268444900" symbol="onUpdate"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="45" lineNum="233" parent="globals/ArcMetrics8View" pc="268444964" symbol="onUpdate"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="45" lineNum="234" parent="globals/ArcMetrics8View" pc="268444996" symbol="onUpdate"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="45" lineNum="235" parent="globals/ArcMetrics8View" pc="268445028" symbol="onUpdate"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="45" lineNum="236" parent="globals/ArcMetrics8View" pc="268445064" symbol="onUpdate"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="45" lineNum="237" parent="globals/ArcMetrics8View" pc="268445101" symbol="onUpdate"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="45" lineNum="238" parent="globals/ArcMetrics8View" pc="268445138" symbol="onUpdate"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="45" lineNum="239" parent="globals/ArcMetrics8View" pc="268445166" symbol="onUpdate"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="45" lineNum="240" parent="globals/ArcMetrics8View" pc="268445195" symbol="onUpdate"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="45" lineNum="241" parent="globals/ArcMetrics8View" pc="268445224" symbol="onUpdate"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="45" lineNum="242" parent="globals/ArcMetrics8View" pc="268445255" symbol="onUpdate"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="45" lineNum="243" parent="globals/ArcMetrics8View" pc="268445266" symbol="onUpdate"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="45" lineNum="244" parent="globals/ArcMetrics8View" pc="268445280" symbol="onUpdate"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="46" lineNum="800" parent="globals/ArcMetrics8View" pc="268445289" symbol="weeksInYear"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="46" lineNum="801" parent="globals/ArcMetrics8View" pc="268445292" symbol="weeksInYear"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="46" lineNum="802" parent="globals/ArcMetrics8View" pc="268445308" symbol="weeksInYear"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="46" lineNum="802" parent="globals/ArcMetrics8View" pc="268445337" symbol="weeksInYear"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="46" lineNum="803" parent="globals/ArcMetrics8View" pc="268445343" symbol="weeksInYear"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="47" lineNum="463" parent="globals/ArcMetrics8View" pc="268445346" symbol="drawProgressTicks"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="47" lineNum="464" parent="globals/ArcMetrics8View" pc="268445349" symbol="drawProgressTicks"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="47" lineNum="464" parent="globals/ArcMetrics8View" pc="268445360" symbol="drawProgressTicks"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="47" lineNum="465" parent="globals/ArcMetrics8View" pc="268445364" symbol="drawProgressTicks"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="47" lineNum="466" parent="globals/ArcMetrics8View" pc="268445377" symbol="drawProgressTicks"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="47" lineNum="467" parent="globals/ArcMetrics8View" pc="268445390" symbol="drawProgressTicks"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="47" lineNum="467" parent="globals/ArcMetrics8View" pc="268445401" symbol="drawProgressTicks"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="47" lineNum="468" parent="globals/ArcMetrics8View" pc="268445416" symbol="drawProgressTicks"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="47" lineNum="469" parent="globals/ArcMetrics8View" pc="268445428" symbol="drawProgressTicks"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="47" lineNum="471" parent="globals/ArcMetrics8View" pc="268445447" symbol="drawProgressTicks"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="47" lineNum="472" parent="globals/ArcMetrics8View" pc="268445458" symbol="drawProgressTicks"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="47" lineNum="473" parent="globals/ArcMetrics8View" pc="268445468" symbol="drawProgressTicks"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="47" lineNum="474" parent="globals/ArcMetrics8View" pc="268445483" symbol="drawProgressTicks"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="47" lineNum="475" parent="globals/ArcMetrics8View" pc="268445505" symbol="drawProgressTicks"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="47" lineNum="476" parent="globals/ArcMetrics8View" pc="268445521" symbol="drawProgressTicks"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="47" lineNum="477" parent="globals/ArcMetrics8View" pc="268445539" symbol="drawProgressTicks"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="47" lineNum="478" parent="globals/ArcMetrics8View" pc="268445549" symbol="drawProgressTicks"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="47" lineNum="479" parent="globals/ArcMetrics8View" pc="268445559" symbol="drawProgressTicks"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="47" lineNum="480" parent="globals/ArcMetrics8View" pc="268445566" symbol="drawProgressTicks"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="47" lineNum="481" parent="globals/ArcMetrics8View" pc="268445573" symbol="drawProgressTicks"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="47" lineNum="482" parent="globals/ArcMetrics8View" pc="268445582" symbol="drawProgressTicks"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="47" lineNum="483" parent="globals/ArcMetrics8View" pc="268445589" symbol="drawProgressTicks"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="48" lineNum="714" parent="globals/ArcMetrics8View" pc="268445733" symbol="fallbackFont"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="48" lineNum="716" parent="globals/ArcMetrics8View" pc="268445736" symbol="fallbackFont"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="48" lineNum="719" parent="globals/ArcMetrics8View" pc="268445743" symbol="fallbackFont"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="48" lineNum="720" parent="globals/ArcMetrics8View" pc="268445749" symbol="fallbackFont"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="48" lineNum="721" parent="globals/ArcMetrics8View" pc="268445755" symbol="fallbackFont"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="48" lineNum="722" parent="globals/ArcMetrics8View" pc="268445771" symbol="fallbackFont"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="48" lineNum="723" parent="globals/ArcMetrics8View" pc="268445793" symbol="fallbackFont"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="48" lineNum="723" parent="globals/ArcMetrics8View" pc="268445800" symbol="fallbackFont"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="48" lineNum="724" parent="globals/ArcMetrics8View" pc="268445809" symbol="fallbackFont"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="48" lineNum="725" parent="globals/ArcMetrics8View" pc="268445817" symbol="fallbackFont"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="48" lineNum="726" parent="globals/ArcMetrics8View" pc="268445821" symbol="fallbackFont"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="48" lineNum="729" parent="globals/ArcMetrics8View" pc="268445841" symbol="fallbackFont"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="49" lineNum="885" parent="globals/ArcMetrics8Delegate" pc="268445844" symbol="onPress"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="49" lineNum="886" parent="globals/ArcMetrics8Delegate" pc="268445847" symbol="onPress"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="49" lineNum="886" parent="globals/ArcMetrics8Delegate" pc="268445863" symbol="onPress"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="49" lineNum="887" parent="globals/ArcMetrics8Delegate" pc="268445868" symbol="onPress"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="49" lineNum="887" parent="globals/ArcMetrics8Delegate" pc="268445884" symbol="onPress"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="49" lineNum="889" parent="globals/ArcMetrics8Delegate" pc="268445889" symbol="onPress"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="49" lineNum="890" parent="globals/ArcMetrics8Delegate" pc="268445898" symbol="onPress"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="49" lineNum="891" parent="globals/ArcMetrics8Delegate" pc="268445922" symbol="onPress"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="49" lineNum="891" parent="globals/ArcMetrics8Delegate" pc="268445928" symbol="onPress"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="49" lineNum="894" parent="globals/ArcMetrics8Delegate" pc="268445933" symbol="onPress"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="49" lineNum="895" parent="globals/ArcMetrics8Delegate" pc="268445959" symbol="onPress"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="49" lineNum="896" parent="globals/ArcMetrics8Delegate" pc="268445974" symbol="onPress"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="49" lineNum="897" parent="globals/ArcMetrics8Delegate" pc="268445985" symbol="onPress"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="49" lineNum="899" parent="globals/ArcMetrics8Delegate" pc="268445989" symbol="onPress"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="49" lineNum="900" parent="globals/ArcMetrics8Delegate" pc="268446018" symbol="onPress"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="50" lineNum="880" parent="globals/ArcMetrics8Delegate" pc="268446037" symbol="initialize"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="50" lineNum="881" parent="globals/ArcMetrics8Delegate" pc="268446039" symbol="initialize"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8View.mc" id="50" lineNum="882" parent="globals/ArcMetrics8Delegate" pc="268446051" symbol="initialize"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8App.mc" id="51" lineNum="11" parent="globals/ArcMetrics8App" pc="268446061" symbol="onStart"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8App.mc" id="52" lineNum="17" parent="globals/ArcMetrics8App" pc="268446064" symbol="getInitialView"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8App.mc" id="52" lineNum="18" parent="globals/ArcMetrics8App" pc="268446066" symbol="getInitialView"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8App.mc" id="53" lineNum="7" parent="globals/ArcMetrics8App" pc="268446092" symbol="initialize"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8App.mc" id="53" lineNum="8" parent="globals/ArcMetrics8App" pc="268446094" symbol="initialize"/>
+        <entry filename="D:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\source\\ArcMetrics8App.mc" id="54" lineNum="14" parent="globals/ArcMetrics8App" pc="268446107" symbol="onStop"/>
+        <entry filename="d:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\bin\\gen\\006-B4536-00\\source\\Rez.mcgen" id="55" lineNum="17" parent="globals/Rez/Layouts" pc="268446110" symbol="WatchFace"/>
+        <entry filename="d:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\bin\\gen\\006-B4536-00\\source\\Rez.mcgen" id="55" lineNum="18" parent="globals/Rez/Layouts" pc="268446121" symbol="WatchFace"/>
+        <entry filename="d:\\Projects\\Garmin - tarcza2\\ArcMetrics8\\bin\\gen\\006-B4536-00\\source\\Rez.mcgen" id="55" lineNum="20" parent="globals/Rez/Layouts" pc="268446237" symbol="WatchFace"/>
+    </pcToLineNum>
+    <symbolTable>
+        <entry field="true" id="8391855" symbol="vo2maxRunning"/>
+        <entry field="true" id="15" symbol="FORCE_24_HOUR"/>
+        <entry id="8388639" module="true" symbol="Graphics"/>
+        <entry field="true" id="14" symbol="ENABLE_CLOCK_GLOW"/>
+        <entry field="true" id="8389346" method="true" symbol="text"/>
+        <entry id="9" object="true" symbol="ArcMetrics8View"/>
+        <entry id="52" method="true" symbol="drawProgressTicks"/>
+        <entry id="8388632" method="true" symbol="&lt;init&gt;"/>
+        <entry id="61" method="true" symbol="metric"/>
+        <entry id="28" symbol="_months"/>
+        <entry id="48" method="true" symbol="drawClock"/>
+        <entry field="true" id="16" symbol="TEXT_BOLD_PX"/>
+        <entry id="50" method="true" symbol="drawFrame"/>
+        <entry id="41" method="true" symbol="clamp"/>
+        <entry field="true" id="33" symbol="_sleeping"/>
+        <entry field="true" id="22" symbol="_floors"/>
+        <entry field="true" id="26" symbol="_lastHr"/>
+        <entry id="8392220" method="true" symbol="getVectorFont"/>
+        <entry id="8388924" module="true" symbol="Gregorian"/>
+        <entry id="8388647" module="true" symbol="UserProfile"/>
+        <entry id="8391839" method="true" symbol="getBodyBatteryHistory"/>
+        <entry field="true" id="8388611" module="true" symbol="Toybox"/>
+        <entry id="68" method="true" symbol="trackedWidth"/>
+        <entry id="20" symbol="_days"/>
+        <entry id="58" method="true" symbol="isLeap"/>
+        <entry id="60" method="true" symbol="line"/>
+        <entry field="true" id="36" symbol="_vo2"/>
+        <entry field="true" id="77" symbol="AppName"/>
+        <entry id="8388633" module="true" symbol="ActivityMonitor"/>
+        <entry id="6" module="true" symbol="globals/Rez/Strings"/>
+        <entry id="8388772" module="true" object="true" symbol="Fonts"/>
+        <entry id="8388631" module="true" symbol="Activity"/>
+        <entry id="8388648" module="true" symbol="WatchUi"/>
+        <entry field="true" id="11" symbol="CLOCK_GLOW_STRENGTH"/>
+        <entry id="2" module="true" symbol="globals/Rez"/>
+        <entry id="8389124" method="true" symbol="onUpdate"/>
+        <entry id="8389375" method="true" object="true" symbol="WatchFace"/>
+        <entry field="true" id="8389065" symbol="locY"/>
+        <entry field="true" id="8389064" symbol="locX"/>
+        <entry id="59" method="true" symbol="isoWeek"/>
+        <entry id="8392172" method="true" symbol="scale"/>
+        <entry id="53" method="true" symbol="drawSteps"/>
+        <entry id="56" method="true" symbol="fontFor"/>
+        <entry id="43" method="true" symbol="daysInMonth"/>
+        <entry id="70" method="true" symbol="warnOnce"/>
+        <entry id="8388771" module="true" object="true" symbol="Drawables"/>
+        <entry id="8389348" symbol="font"/>
+        <entry id="63" method="true" symbol="px"/>
+        <entry id="44" method="true" symbol="digit"/>
+        <entry id="5" module="true" symbol="globals/Rez/Layouts"/>
+        <entry id="8389942" method="true" symbol="exitTo"/>
+        <entry field="true" id="17" symbol="_battery"/>
+        <entry id="46" method="true" symbol="drawBattery"/>
+        <entry field="true" id="31" symbol="_ready"/>
+        <entry id="45" method="true" symbol="drawAmbient"/>
+        <entry id="8389122" method="true" symbol="onLayout"/>
+        <entry id="8389376" method="true" symbol="onEnterSleep"/>
+        <entry field="true" id="8389063" symbol="identifier"/>
+        <entry id="8389349" symbol="justification"/>
+        <entry id="55" method="true" symbol="firstValid"/>
+        <entry field="true" id="27" symbol="_lastMetrics"/>
+        <entry id="47" method="true" symbol="drawCalendarAndVitals"/>
+        <entry field="true" id="19" symbol="_clockBold"/>
+        <entry id="49" method="true" symbol="drawClockGlow"/>
+        <entry id="3" module="true" symbol="globals/Rez/Drawables"/>
+        <entry id="39" method="true" symbol="adjacentDate"/>
+        <entry id="8389809" symbol="order"/>
+        <entry field="true" id="30" symbol="_oy"/>
+        <entry field="true" id="29" symbol="_ox"/>
+        <entry field="true" id="24" symbol="_goal"/>
+        <entry field="true" id="37" symbol="_vo2IsCycling"/>
+        <entry field="true" id="25" symbol="_hr"/>
+        <entry id="57" method="true" symbol="insideField"/>
+        <entry id="8389377" method="true" symbol="onExitSleep"/>
+        <entry id="8388644" module="true" symbol="System"/>
+        <entry field="true" id="76" symbol="BarlowTime"/>
+        <entry field="true" id="13" symbol="ENABLE_AOD"/>
+        <entry id="8388645" module="true" symbol="Time"/>
+        <entry id="8388769" module="true" object="true" symbol="Rez"/>
+        <entry id="69" method="true" symbol="valueString"/>
+        <entry field="true" id="10" symbol="BLACK"/>
+        <entry id="67" method="true" symbol="traceStartup"/>
+        <entry field="true" id="34" symbol="_steps"/>
+        <entry id="8388640" module="true" symbol="Lang"/>
+        <entry field="true" id="75" symbol="LauncherIcon"/>
+        <entry id="8388610" symbol="statics"/>
+        <entry id="8389123" method="true" symbol="onShow"/>
+        <entry id="8389350" module="true" symbol="globals"/>
+        <entry id="62" method="true" symbol="polygon"/>
+        <entry id="8391962" module="true" symbol="Complications"/>
+        <entry id="8" object="true" symbol="ArcMetrics8Delegate"/>
+        <entry id="8388770" module="true" object="true" symbol="Strings"/>
+        <entry field="true" id="35" symbol="_traceStartup"/>
+        <entry id="42" method="true" symbol="complicationAt"/>
+        <entry field="true" id="12" symbol="DEMO_MODE"/>
+        <entry field="true" id="32" symbol="_scale"/>
+        <entry id="54" method="true" symbol="fallbackFont"/>
+        <entry field="true" id="74" symbol="_view"/>
+        <entry field="true" id="8389872" symbol="floorsClimbed"/>
+        <entry id="8388702" method="true" symbol="initialize"/>
+        <entry id="8389279" method="true" symbol="onStart"/>
+        <entry id="8389808" symbol="period"/>
+        <entry id="8388641" module="true" symbol="Math"/>
+        <entry id="8391701" method="true" symbol="setAntiAlias"/>
+        <entry id="8389280" method="true" symbol="getInitialView"/>
+        <entry id="8389281" method="true" symbol="onStop"/>
+        <entry field="true" id="8389347" symbol="color"/>
+        <entry id="65" method="true" symbol="rounded"/>
+        <entry field="true" id="38" symbol="_warned"/>
+        <entry id="8389781" module="true" symbol="SensorHistory"/>
+        <entry id="71" method="true" symbol="weekday"/>
+        <entry id="8392031" method="true" symbol="onPress"/>
+        <entry field="true" id="23" symbol="_fonts"/>
+        <entry id="51" method="true" symbol="drawProgress"/>
+        <entry id="72" method="true" symbol="weeksInYear"/>
+        <entry id="7" object="true" symbol="ArcMetrics8App"/>
+        <entry id="73" module="true" symbol="Layouts"/>
+        <entry id="66" method="true" symbol="stepFraction"/>
+        <entry id="40" method="true" symbol="batteryFraction"/>
+        <entry id="4" module="true" symbol="globals/Rez/Fonts"/>
+        <entry id="64" method="true" symbol="refreshMetrics"/>
+        <entry id="8389125" method="true" symbol="onHide"/>
+        <entry field="true" id="8391856" symbol="vo2maxCycling"/>
+        <entry id="8388635" module="true" symbol="Application"/>
+        <entry field="true" id="8390079" method="true" symbol="y"/>
+        <entry field="true" id="8390078" method="true" symbol="x"/>
+        <entry field="true" id="21" symbol="_energy"/>
+        <entry field="true" id="18" symbol="_calories"/>
+    </symbolTable>
+    <localVars>
+        <entry arg="true" endPc="268435913" name="screenX" stackId="1" startPc="268435534"/>
+        <entry arg="true" endPc="268435913" name="screenY" stackId="2" startPc="268435534"/>
+        <entry endPc="268435913" name="localX" stackId="3" startPc="268435537"/>
+        <entry endPc="268435913" name="localY" stackId="4" startPc="268435537"/>
+        <entry arg="true" endPc="268435982" name="tag" stackId="1" startPc="268435914"/>
+        <entry arg="true" endPc="268435982" name="error" stackId="2" startPc="268435914"/>
+        <entry arg="true" endPc="268436095" name="dc" stackId="1" startPc="268435983"/>
+        <entry arg="true" endPc="268436095" name="value" stackId="2" startPc="268435983"/>
+        <entry arg="true" endPc="268436095" name="font" stackId="3" startPc="268435983"/>
+        <entry arg="true" endPc="268436095" name="tracking" stackId="4" startPc="268435983"/>
+        <entry endPc="268436095" name="width" stackId="5" startPc="268435986"/>
+        <entry endPc="268436052" name="i" stackId="6" startPc="268436005"/>
+        <entry arg="true" endPc="268436225" name="year" stackId="1" startPc="268436096"/>
+        <entry arg="true" endPc="268436225" name="month" stackId="2" startPc="268436096"/>
+        <entry arg="true" endPc="268436225" name="day" stackId="3" startPc="268436096"/>
+        <entry endPc="268436225" name="offsets" stackId="4" startPc="268436099"/>
+        <entry arg="true" endPc="268436273" name="value" stackId="1" startPc="268436226"/>
+        <entry endPc="268436273" name="result" stackId="2" startPc="268436229"/>
+        <entry arg="true" endPc="268436410" name="year" stackId="1" startPc="268436274"/>
+        <entry arg="true" endPc="268436410" name="month" stackId="2" startPc="268436274"/>
+        <entry arg="true" endPc="268436410" name="day" stackId="3" startPc="268436274"/>
+        <entry arg="true" endPc="268436410" name="direction" stackId="4" startPc="268436274"/>
+        <entry arg="true" endPc="268436662" name="dc" stackId="1" startPc="268436411"/>
+        <entry endPc="268436661" name="strength" stackId="2" startPc="268436414"/>
+        <entry endPc="268436661" name="centerX" stackId="3" startPc="268436414"/>
+        <entry endPc="268436661" name="centerY" stackId="4" startPc="268436414"/>
+        <entry endPc="268436661" name="lastShade" stackId="5" startPc="268436414"/>
+        <entry endPc="268436641" name="layer" stackId="6" startPc="268436498"/>
+        <entry endPc="268436631" name="radius" stackId="7" startPc="268436498"/>
+        <entry endPc="268436631" name="fade" stackId="8" startPc="268436498"/>
+        <entry endPc="268436631" name="shade" stackId="9" startPc="268436498"/>
+        <entry endPc="268436628" name="color" stackId="10" startPc="268436557"/>
+        <entry arg="true" endPc="268436909" name="height" stackId="1" startPc="268436663"/>
+        <entry endPc="268436909" name="key" stackId="2" startPc="268436666"/>
+        <entry endPc="268436909" name="font" stackId="3" startPc="268436666"/>
+        <entry endPc="268436834" name="base" stackId="4" startPc="268436757"/>
+        <entry endPc="268436834" name="baseHeight" stackId="5" startPc="268436757"/>
+        <entry endPc="268436867" name="e" stackId="6" startPc="268436841"/>
+        <entry arg="true" endPc="268436950" name="pointX" stackId="1" startPc="268436910"/>
+        <entry arg="true" endPc="268436950" name="pointY" stackId="2" startPc="268436910"/>
+        <entry arg="true" endPc="268436950" name="left" stackId="3" startPc="268436910"/>
+        <entry arg="true" endPc="268436950" name="top" stackId="4" startPc="268436910"/>
+        <entry arg="true" endPc="268436950" name="right" stackId="5" startPc="268436910"/>
+        <entry arg="true" endPc="268436950" name="bottom" stackId="6" startPc="268436910"/>
+        <entry arg="true" endPc="268436987" name="year" stackId="1" startPc="268436951"/>
+        <entry arg="true" endPc="268437274" name="dc" stackId="1" startPc="268436988"/>
+        <entry arg="true" endPc="268437274" name="hour" stackId="2" startPc="268436988"/>
+        <entry arg="true" endPc="268437274" name="minute" stackId="3" startPc="268436988"/>
+        <entry arg="true" endPc="268437274" name="left" stackId="4" startPc="268436988"/>
+        <entry arg="true" endPc="268437274" name="top" stackId="5" startPc="268436988"/>
+        <entry arg="true" endPc="268437274" name="size" stackId="6" startPc="268436988"/>
+        <entry arg="true" endPc="268437274" name="color" stackId="7" startPc="268436988"/>
+        <entry endPc="268437273" name="h1" stackId="8" startPc="268436991"/>
+        <entry endPc="268437273" name="h2" stackId="9" startPc="268436991"/>
+        <entry endPc="268437273" name="m1" stackId="10" startPc="268436991"/>
+        <entry endPc="268437273" name="m2" stackId="11" startPc="268436991"/>
+        <entry arg="true" endPc="268437417" name="dc" stackId="1" startPc="268437275"/>
+        <entry arg="true" endPc="268437417" name="hour" stackId="2" startPc="268437275"/>
+        <entry arg="true" endPc="268437417" name="minute" stackId="3" startPc="268437275"/>
+        <entry arg="true" endPc="268437417" name="day" stackId="4" startPc="268437275"/>
+        <entry arg="true" endPc="268437417" name="month" stackId="5" startPc="268437275"/>
+        <entry endPc="268437416" name="shiftX" stackId="6" startPc="268437278"/>
+        <entry endPc="268437416" name="shiftY" stackId="7" startPc="268437278"/>
+        <entry arg="true" endPc="268437636" name="dc" stackId="1" startPc="268437418"/>
+        <entry arg="true" endPc="268437636" name="value" stackId="2" startPc="268437418"/>
+        <entry arg="true" endPc="268437636" name="cx" stackId="3" startPc="268437418"/>
+        <entry arg="true" endPc="268437636" name="cy" stackId="4" startPc="268437418"/>
+        <entry arg="true" endPc="268437636" name="height" stackId="5" startPc="268437418"/>
+        <entry arg="true" endPc="268437636" name="color" stackId="6" startPc="268437418"/>
+        <entry arg="true" endPc="268437636" name="tracking" stackId="7" startPc="268437418"/>
+        <entry endPc="268437635" name="font" stackId="8" startPc="268437421"/>
+        <entry endPc="268437635" name="cursor" stackId="9" startPc="268437421"/>
+        <entry endPc="268437635" name="i" stackId="10" startPc="268437498"/>
+        <entry endPc="268437625" name="ch" stackId="11" startPc="268437498"/>
+        <entry endPc="268437625" name="drawX" stackId="12" startPc="268437498"/>
+        <entry endPc="268437592" name="offset" stackId="13" startPc="268437552"/>
+        <entry arg="true" endPc="268437669" name="value" stackId="1" startPc="268437637"/>
+        <entry arg="true" endPc="268437669" name="low" stackId="2" startPc="268437637"/>
+        <entry arg="true" endPc="268437669" name="high" stackId="3" startPc="268437637"/>
+        <entry arg="true" endPc="268438657" name="epoch" stackId="1" startPc="268437670"/>
+        <entry endPc="268437953" name="info" stackId="2" startPc="268437875"/>
+        <entry endPc="268437986" name="e" stackId="3" startPc="268437960"/>
+        <entry endPc="268438046" name="e" stackId="4" startPc="268438020"/>
+        <entry endPc="268438143" name="history" stackId="5" startPc="268438067"/>
+        <entry endPc="268438179" name="e" stackId="6" startPc="268438153"/>
+        <entry endPc="268438336" name="profile" stackId="7" startPc="268438185"/>
+        <entry endPc="268438369" name="e" stackId="8" startPc="268438343"/>
+        <entry endPc="268438486" name="live" stackId="9" startPc="268438429"/>
+        <entry endPc="268438519" name="e" stackId="10" startPc="268438493"/>
+        <entry endPc="268438612" name="samples" stackId="11" startPc="268438534"/>
+        <entry endPc="268438645" name="e" stackId="12" startPc="268438619"/>
+        <entry arg="true" endPc="268439339" name="dc" stackId="1" startPc="268438658"/>
+        <entry arg="true" endPc="268439339" name="start" stackId="2" startPc="268438658"/>
+        <entry arg="true" endPc="268439339" name="sweep" stackId="3" startPc="268438658"/>
+        <entry arg="true" endPc="268439339" name="fraction" stackId="4" startPc="268438658"/>
+        <entry endPc="268439338" name="radius" stackId="5" startPc="268438661"/>
+        <entry endPc="268439338" name="direction" stackId="6" startPc="268438661"/>
+        <entry endPc="268439338" name="sign" stackId="7" startPc="268438661"/>
+        <entry endPc="268439338" name="span" stackId="8" startPc="268438661"/>
+        <entry endPc="268439338" name="first" stackId="9" startPc="268438661"/>
+        <entry endPc="268439338" name="totalDegrees" stackId="10" startPc="268438661"/>
+        <entry endPc="268439338" name="centerX" stackId="11" startPc="268438661"/>
+        <entry endPc="268439338" name="centerY" stackId="12" startPc="268438661"/>
+        <entry endPc="268439338" name="tickRadius" stackId="13" startPc="268438661"/>
+        <entry endPc="268439323" name="filledDegrees" stackId="14" startPc="268438864"/>
+        <entry endPc="268439323" name="roundedEnd" stackId="15" startPc="268438864"/>
+        <entry endPc="268439212" name="segment" stackId="16" startPc="268439004"/>
+        <entry endPc="268439202" name="blend" stackId="17" startPc="268439004"/>
+        <entry endPc="268439202" name="red" stackId="18" startPc="268439004"/>
+        <entry endPc="268439202" name="green" stackId="19" startPc="268439004"/>
+        <entry endPc="268439202" name="blue" stackId="20" startPc="268439004"/>
+        <entry endPc="268439202" name="color" stackId="21" startPc="268439004"/>
+        <entry endPc="268439202" name="a0" stackId="22" startPc="268439004"/>
+        <entry endPc="268439202" name="a1" stackId="23" startPc="268439004"/>
+        <entry endPc="268439323" name="theta" stackId="24" startPc="268438864"/>
+        <entry arg="true" endPc="268441274" name="dc" stackId="1" startPc="268439340"/>
+        <entry arg="true" endPc="268441274" name="n" stackId="2" startPc="268439340"/>
+        <entry arg="true" endPc="268441274" name="left" stackId="3" startPc="268439340"/>
+        <entry arg="true" endPc="268441274" name="top" stackId="4" startPc="268439340"/>
+        <entry arg="true" endPc="268441274" name="k" stackId="5" startPc="268439340"/>
+        <entry arg="true" endPc="268441274" name="color" stackId="6" startPc="268439340"/>
+        <entry arg="true" endPc="268441406" name="dc" stackId="1" startPc="268441275"/>
+        <entry endPc="268441405" name="side" stackId="2" startPc="268441278"/>
+        <entry arg="true" endPc="268441841" name="dc" stackId="1" startPc="268441429"/>
+        <entry endPc="268441840" name="label" stackId="2" startPc="268441432"/>
+        <entry endPc="268441840" name="font" stackId="3" startPc="268441432"/>
+        <entry endPc="268441840" name="width" stackId="4" startPc="268441432"/>
+        <entry endPc="268441840" name="iconWidth" stackId="5" startPc="268441432"/>
+        <entry endPc="268441840" name="gap" stackId="6" startPc="268441432"/>
+        <entry endPc="268441840" name="left" stackId="7" startPc="268441432"/>
+        <entry endPc="268441840" name="fillWidth" stackId="8" startPc="268441432"/>
+        <entry arg="true" endPc="268442050" name="dc" stackId="1" startPc="268441842"/>
+        <entry arg="true" endPc="268442050" name="left" stackId="2" startPc="268441842"/>
+        <entry arg="true" endPc="268442050" name="top" stackId="3" startPc="268441842"/>
+        <entry arg="true" endPc="268442050" name="width" stackId="4" startPc="268441842"/>
+        <entry arg="true" endPc="268442050" name="height" stackId="5" startPc="268441842"/>
+        <entry arg="true" endPc="268442050" name="radius" stackId="6" startPc="268441842"/>
+        <entry arg="true" endPc="268442050" name="color" stackId="7" startPc="268441842"/>
+        <entry endPc="268442049" name="drawX" stackId="8" startPc="268441845"/>
+        <entry endPc="268442049" name="drawY" stackId="9" startPc="268441845"/>
+        <entry endPc="268442049" name="drawWidth" stackId="10" startPc="268441845"/>
+        <entry endPc="268442049" name="drawHeight" stackId="11" startPc="268441845"/>
+        <entry arg="true" endPc="268442763" name="dc" stackId="1" startPc="268442051"/>
+        <entry arg="true" endPc="268442763" name="year" stackId="2" startPc="268442051"/>
+        <entry arg="true" endPc="268442763" name="month" stackId="3" startPc="268442051"/>
+        <entry arg="true" endPc="268442763" name="day" stackId="4" startPc="268442051"/>
+        <entry arg="true" endPc="268442763" name="dow" stackId="5" startPc="268442051"/>
+        <entry endPc="268442339" name="j" stackId="6" startPc="268442191"/>
+        <entry endPc="268442329" name="dx" stackId="7" startPc="268442191"/>
+        <entry endPc="268442762" name="prev" stackId="8" startPc="268442054"/>
+        <entry endPc="268442762" name="next" stackId="9" startPc="268442054"/>
+        <entry arg="true" endPc="268442853" name="dc" stackId="1" startPc="268442764"/>
+        <entry arg="true" endPc="268442853" name="x1" stackId="2" startPc="268442764"/>
+        <entry arg="true" endPc="268442853" name="y1" stackId="3" startPc="268442764"/>
+        <entry arg="true" endPc="268442853" name="x2" stackId="4" startPc="268442764"/>
+        <entry arg="true" endPc="268442853" name="y2" stackId="5" startPc="268442764"/>
+        <entry arg="true" endPc="268442853" name="color" stackId="6" startPc="268442764"/>
+        <entry arg="true" endPc="268442853" name="thickness" stackId="7" startPc="268442764"/>
+        <entry arg="true" endPc="268442973" name="iterator" stackId="1" startPc="268442854"/>
+        <entry arg="true" endPc="268442973" name="minimum" stackId="2" startPc="268442854"/>
+        <entry arg="true" endPc="268442973" name="maximum" stackId="3" startPc="268442854"/>
+        <entry endPc="268442971" name="i" stackId="4" startPc="268442879"/>
+        <entry endPc="268442961" name="sample" stackId="5" startPc="268442879"/>
+        <entry arg="true" endPc="268443275" name="dc" stackId="1" startPc="268443047"/>
+        <entry endPc="268443274" name="percent" stackId="2" startPc="268443050"/>
+        <entry arg="true" endPc="268443307" name="dc" stackId="1" startPc="268443276"/>
+        <entry arg="true" endPc="268443441" name="stage" stackId="1" startPc="268443407"/>
+        <entry arg="true" endPc="268443584" name="year" stackId="1" startPc="268443442"/>
+        <entry arg="true" endPc="268443584" name="month" stackId="2" startPc="268443442"/>
+        <entry arg="true" endPc="268443584" name="day" stackId="3" startPc="268443442"/>
+        <entry arg="true" endPc="268443584" name="dow" stackId="4" startPc="268443442"/>
+        <entry endPc="268443584" name="ordinal" stackId="5" startPc="268443445"/>
+        <entry endPc="268443487" name="m" stackId="6" startPc="268443461"/>
+        <entry endPc="268443584" name="isoDay" stackId="7" startPc="268443445"/>
+        <entry endPc="268443584" name="week" stackId="8" startPc="268443445"/>
+        <entry arg="true" endPc="268443630" name="year" stackId="1" startPc="268443585"/>
+        <entry arg="true" endPc="268443630" name="month" stackId="2" startPc="268443585"/>
+        <entry endPc="268443630" name="lengths" stackId="3" startPc="268443588"/>
+        <entry arg="true" endPc="268443688" name="value" stackId="1" startPc="268443631"/>
+        <entry arg="true" endPc="268443894" name="dc" stackId="1" startPc="268443689"/>
+        <entry arg="true" endPc="268443894" name="left" stackId="2" startPc="268443689"/>
+        <entry arg="true" endPc="268443894" name="top" stackId="3" startPc="268443689"/>
+        <entry arg="true" endPc="268443894" name="scale" stackId="4" startPc="268443689"/>
+        <entry arg="true" endPc="268443894" name="color" stackId="5" startPc="268443689"/>
+        <entry arg="true" endPc="268443894" name="points" stackId="6" startPc="268443689"/>
+        <entry endPc="268443893" name="extra" stackId="7" startPc="268443692"/>
+        <entry endPc="268443893" name="oy" stackId="8" startPc="268443752"/>
+        <entry endPc="268443883" name="ox" stackId="9" startPc="268443763"/>
+        <entry endPc="268443873" name="result" stackId="10" startPc="268443763"/>
+        <entry endPc="268443861" name="i" stackId="11" startPc="268443783"/>
+        <entry arg="true" endPc="268443999" name="dc" stackId="1" startPc="268443895"/>
+        <entry arg="true" endPc="268443999" name="value" stackId="2" startPc="268443895"/>
+        <entry arg="true" endPc="268443999" name="cx" stackId="3" startPc="268443895"/>
+        <entry arg="true" endPc="268443999" name="cy" stackId="4" startPc="268443895"/>
+        <entry arg="true" endPc="268443999" name="height" stackId="5" startPc="268443895"/>
+        <entry arg="true" endPc="268443999" name="maxWidth" stackId="6" startPc="268443895"/>
+        <entry endPc="268443998" name="label" stackId="7" startPc="268443898"/>
+        <entry endPc="268443998" name="font" stackId="8" startPc="268443898"/>
+        <entry endPc="268443998" name="width" stackId="9" startPc="268443898"/>
+        <entry arg="true" endPc="268444034" name="value" stackId="1" startPc="268444000"/>
+        <entry arg="true" endPc="268444069" name="value" stackId="1" startPc="268444035"/>
+        <entry arg="true" endPc="268445288" name="dc" stackId="1" startPc="268444085"/>
+        <entry endPc="268445287" name="now" stackId="2" startPc="268444088"/>
+        <entry endPc="268445287" name="date" stackId="3" startPc="268444088"/>
+        <entry endPc="268445287" name="year" stackId="4" startPc="268444088"/>
+        <entry endPc="268445287" name="month" stackId="5" startPc="268444088"/>
+        <entry endPc="268445287" name="day" stackId="6" startPc="268444088"/>
+        <entry endPc="268445287" name="dow" stackId="7" startPc="268444088"/>
+        <entry endPc="268445287" name="hour" stackId="8" startPc="268444088"/>
+        <entry endPc="268445287" name="minute" stackId="9" startPc="268444088"/>
+        <entry endPc="268445287" name="second" stackId="10" startPc="268444088"/>
+        <entry endPc="268445287" name="week" stackId="11" startPc="268444088"/>
+        <entry arg="true" endPc="268445345" name="year" stackId="1" startPc="268445289"/>
+        <entry endPc="268445345" name="jan1" stackId="2" startPc="268445292"/>
+        <entry arg="true" endPc="268445732" name="dc" stackId="1" startPc="268445346"/>
+        <entry arg="true" endPc="268445732" name="centerX" stackId="2" startPc="268445346"/>
+        <entry arg="true" endPc="268445732" name="centerY" stackId="3" startPc="268445346"/>
+        <entry arg="true" endPc="268445732" name="radius" stackId="4" startPc="268445346"/>
+        <entry arg="true" endPc="268445732" name="start" stackId="5" startPc="268445346"/>
+        <entry arg="true" endPc="268445732" name="sweep" stackId="6" startPc="268445346"/>
+        <entry arg="true" endPc="268445732" name="fraction" stackId="7" startPc="268445346"/>
+        <entry endPc="268445731" name="halfLength" stackId="8" startPc="268445349"/>
+        <entry endPc="268445731" name="halfWidth" stackId="9" startPc="268445349"/>
+        <entry endPc="268445731" name="index" stackId="10" startPc="268445458"/>
+        <entry endPc="268445721" name="progress" stackId="11" startPc="268445458"/>
+        <entry endPc="268445718" name="angle" stackId="12" startPc="268445483"/>
+        <entry endPc="268445718" name="radialX" stackId="13" startPc="268445483"/>
+        <entry endPc="268445718" name="radialY" stackId="14" startPc="268445483"/>
+        <entry endPc="268445718" name="midX" stackId="15" startPc="268445483"/>
+        <entry endPc="268445718" name="midY" stackId="16" startPc="268445483"/>
+        <entry endPc="268445718" name="alongX" stackId="17" startPc="268445483"/>
+        <entry endPc="268445718" name="alongY" stackId="18" startPc="268445483"/>
+        <entry endPc="268445718" name="acrossX" stackId="19" startPc="268445483"/>
+        <entry endPc="268445718" name="acrossY" stackId="20" startPc="268445483"/>
+        <entry arg="true" endPc="268445843" name="pixelHeight" stackId="1" startPc="268445733"/>
+        <entry endPc="268445843" name="candidates" stackId="2" startPc="268445736"/>
+        <entry endPc="268445843" name="best" stackId="3" startPc="268445736"/>
+        <entry endPc="268445843" name="bestDistance" stackId="4" startPc="268445736"/>
+        <entry endPc="268445840" name="i" stackId="5" startPc="268445771"/>
+        <entry endPc="268445830" name="distance" stackId="6" startPc="268445771"/>
+        <entry arg="true" endPc="268446036" name="clickEvent" stackId="1" startPc="268445844"/>
+        <entry endPc="268446035" name="point" stackId="2" startPc="268445847"/>
+        <entry endPc="268446035" name="target" stackId="3" startPc="268445847"/>
+        <entry endPc="268445978" name="id" stackId="4" startPc="268445933"/>
+        <entry endPc="268446030" name="error" stackId="5" startPc="268445985"/>
+        <entry arg="true" endPc="268446060" name="view" stackId="1" startPc="268446037"/>
+        <entry arg="true" endPc="268446246" name="dc" stackId="1" startPc="268446110"/>
+        <entry endPc="268446246" name="rez_cmp_local_text_TimeLabel" stackId="2" startPc="268446121"/>
+    </localVars>
+    <deviceInfo deviceVersion="69f9c27a08d175c50b86464a70c24d15718945cb" partNumber="006-B4536-00"/>
+    <annotations>
+        <annotationEntry annotation="initialized" class="Drawables" module="globals/Rez" symbol="LauncherIcon"/>
+        <annotationEntry annotation="initialized" class="Fonts" module="globals/Rez" symbol="BarlowTime"/>
+        <annotationEntry annotation="initialized" class="Strings" module="globals/Rez" symbol="AppName"/>
+    </annotations>
+    <dataEntryOffsetMappings>
+        <dataEntry label="globals" offset="67" parentId="" symbolId="globals" type="module"/>
+        <dataEntry label="globals/ArcMetrics8View" offset="134" parentId="globals" symbolId="ArcMetrics8View" type="class"/>
+        <dataEntry label="globals/Rez" offset="826" parentId="globals" symbolId="Rez" type="module"/>
+        <dataEntry label="globals/ArcMetrics8Delegate" offset="888" parentId="globals" symbolId="ArcMetrics8Delegate" type="class"/>
+        <dataEntry label="globals/ArcMetrics8App" offset="950" parentId="globals" symbolId="ArcMetrics8App" type="class"/>
+        <dataEntry label="globals/Rez/Drawables" offset="1021" parentId="Rez" symbolId="Drawables" type="module"/>
+        <dataEntry label="globals/Rez/Layouts" offset="1056" parentId="Rez" symbolId="Layouts" type="module"/>
+        <dataEntry label="globals/Rez/Fonts" offset="1091" parentId="Rez" symbolId="Fonts" type="module"/>
+        <dataEntry label="globals/Rez/Strings" offset="1126" parentId="Rez" symbolId="Strings" type="module"/>
+    </dataEntryOffsetMappings>
+    <functions>
+        <functionEntry accessMode="public" endPc="268435489" name="&lt;init&gt;" parent="ArcMetrics8View" startPc="268435460">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268435509" name="&lt;init&gt;" parent="Rez" startPc="268435490">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268435521" name="&lt;init&gt;" parent="ArcMetrics8Delegate" startPc="268435510">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268435533" name="&lt;init&gt;" parent="ArcMetrics8App" startPc="268435522">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268435913" name="complicationAt" parent="ArcMetrics8View" startPc="268435534">
+            <param id="screenX"/>
+            <param id="screenY"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268435982" name="warnOnce" parent="ArcMetrics8View" startPc="268435914">
+            <param id="tag"/>
+            <param id="error"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268436095" name="trackedWidth" parent="ArcMetrics8View" startPc="268435983">
+            <param id="dc"/>
+            <param id="value"/>
+            <param id="font"/>
+            <param id="tracking"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268436225" name="weekday" parent="ArcMetrics8View" startPc="268436096">
+            <param id="year"/>
+            <param id="month"/>
+            <param id="day"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268436273" name="px" parent="ArcMetrics8View" startPc="268436226">
+            <param id="value"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268436410" name="adjacentDate" parent="ArcMetrics8View" startPc="268436274">
+            <param id="year"/>
+            <param id="month"/>
+            <param id="day"/>
+            <param id="direction"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268436662" name="drawClockGlow" parent="ArcMetrics8View" startPc="268436411">
+            <param id="dc"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268436909" name="fontFor" parent="ArcMetrics8View" startPc="268436663">
+            <param id="height"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268436950" name="insideField" parent="ArcMetrics8View" startPc="268436910">
+            <param id="pointX"/>
+            <param id="pointY"/>
+            <param id="left"/>
+            <param id="top"/>
+            <param id="right"/>
+            <param id="bottom"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268436987" name="isLeap" parent="ArcMetrics8View" startPc="268436951">
+            <param id="year"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268437274" name="drawClock" parent="ArcMetrics8View" startPc="268436988">
+            <param id="dc"/>
+            <param id="hour"/>
+            <param id="minute"/>
+            <param id="left"/>
+            <param id="top"/>
+            <param id="size"/>
+            <param id="color"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268437417" name="drawAmbient" parent="ArcMetrics8View" startPc="268437275">
+            <param id="dc"/>
+            <param id="hour"/>
+            <param id="minute"/>
+            <param id="day"/>
+            <param id="month"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268437636" name="text" parent="ArcMetrics8View" startPc="268437418">
+            <param id="dc"/>
+            <param id="value"/>
+            <param id="cx"/>
+            <param id="cy"/>
+            <param id="height"/>
+            <param id="color"/>
+            <param id="tracking"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268437669" name="clamp" parent="ArcMetrics8View" startPc="268437637">
+            <param id="value"/>
+            <param id="low"/>
+            <param id="high"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268438657" name="refreshMetrics" parent="ArcMetrics8View" startPc="268437670">
+            <param id="epoch"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268439339" name="drawProgress" parent="ArcMetrics8View" startPc="268438658">
+            <param id="dc"/>
+            <param id="start"/>
+            <param id="sweep"/>
+            <param id="fraction"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268441274" name="digit" parent="ArcMetrics8View" startPc="268439340">
+            <param id="dc"/>
+            <param id="n"/>
+            <param id="left"/>
+            <param id="top"/>
+            <param id="k"/>
+            <param id="color"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268441406" name="onLayout" parent="ArcMetrics8View" startPc="268441275">
+            <param id="dc"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268441428" name="onEnterSleep" parent="ArcMetrics8View" startPc="268441407">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268441841" name="drawBattery" parent="ArcMetrics8View" startPc="268441429">
+            <param id="dc"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268442050" name="rounded" parent="ArcMetrics8View" startPc="268441842">
+            <param id="dc"/>
+            <param id="left"/>
+            <param id="top"/>
+            <param id="width"/>
+            <param id="height"/>
+            <param id="radius"/>
+            <param id="color"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268442763" name="drawCalendarAndVitals" parent="ArcMetrics8View" startPc="268442051">
+            <param id="dc"/>
+            <param id="year"/>
+            <param id="month"/>
+            <param id="day"/>
+            <param id="dow"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268442853" name="line" parent="ArcMetrics8View" startPc="268442764">
+            <param id="dc"/>
+            <param id="x1"/>
+            <param id="y1"/>
+            <param id="x2"/>
+            <param id="y2"/>
+            <param id="color"/>
+            <param id="thickness"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268442973" name="firstValid" parent="ArcMetrics8View" startPc="268442854">
+            <param id="iterator"/>
+            <param id="minimum"/>
+            <param id="maximum"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268443046" name="stepFraction" parent="ArcMetrics8View" startPc="268442974">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268443275" name="drawSteps" parent="ArcMetrics8View" startPc="268443047">
+            <param id="dc"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268443307" name="drawFrame" parent="ArcMetrics8View" startPc="268443276">
+            <param id="dc"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268443349" name="batteryFraction" parent="ArcMetrics8View" startPc="268443308">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" name="onHide" parent="ArcMetrics8View">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268443387" name="onExitSleep" parent="ArcMetrics8View" startPc="268443350">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268443406" name="onShow" parent="ArcMetrics8View" startPc="268443388">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268443441" name="traceStartup" parent="ArcMetrics8View" startPc="268443407">
+            <param id="stage"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268443584" name="isoWeek" parent="ArcMetrics8View" startPc="268443442">
+            <param id="year"/>
+            <param id="month"/>
+            <param id="day"/>
+            <param id="dow"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268443630" name="daysInMonth" parent="ArcMetrics8View" startPc="268443585">
+            <param id="year"/>
+            <param id="month"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268443688" name="valueString" parent="ArcMetrics8View" startPc="268443631">
+            <param id="value"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268443894" name="polygon" parent="ArcMetrics8View" startPc="268443689">
+            <param id="dc"/>
+            <param id="left"/>
+            <param id="top"/>
+            <param id="scale"/>
+            <param id="color"/>
+            <param id="points"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268443999" name="metric" parent="ArcMetrics8View" startPc="268443895">
+            <param id="dc"/>
+            <param id="value"/>
+            <param id="cx"/>
+            <param id="cy"/>
+            <param id="height"/>
+            <param id="maxWidth"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268444034" name="x" parent="ArcMetrics8View" startPc="268444000">
+            <param id="value"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268444069" name="y" parent="ArcMetrics8View" startPc="268444035">
+            <param id="value"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268444084" name="initialize" parent="ArcMetrics8View" startPc="268444070">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268445288" name="onUpdate" parent="ArcMetrics8View" startPc="268444085">
+            <param id="dc"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268445345" name="weeksInYear" parent="ArcMetrics8View" startPc="268445289">
+            <param id="year"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268445732" name="drawProgressTicks" parent="ArcMetrics8View" startPc="268445346">
+            <param id="dc"/>
+            <param id="centerX"/>
+            <param id="centerY"/>
+            <param id="radius"/>
+            <param id="start"/>
+            <param id="sweep"/>
+            <param id="fraction"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268445843" name="fallbackFont" parent="ArcMetrics8View" startPc="268445733">
+            <param id="pixelHeight"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" name="&lt;init&gt;" parent="Drawables">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" name="&lt;init&gt;" parent="Layouts">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" name="&lt;init&gt;" parent="Fonts">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" name="&lt;init&gt;" parent="Strings">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268446036" name="onPress" parent="ArcMetrics8Delegate" startPc="268445844">
+            <param id="clickEvent"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268446060" name="initialize" parent="ArcMetrics8Delegate" startPc="268446037">
+            <param id="view"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268446063" name="onStart" parent="ArcMetrics8App" startPc="268446061">
+            <param id="state"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268446091" name="getInitialView" parent="ArcMetrics8App" startPc="268446064">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268446106" name="initialize" parent="ArcMetrics8App" startPc="268446092">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268446109" name="onStop" parent="ArcMetrics8App" startPc="268446107">
+            <param id="state"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268446246" name="WatchFace" parent="Layouts" startPc="268446110">
+            <param id="dc"/>
+            <documentation/>
+        </functionEntry>
+    </functions>
+</debugInfo>
